@@ -1,0 +1,5 @@
+# The floor is byte-for-byte: never let git rewrite line endings in the
+# vendored artifact, its licence, or the frozen lockfile.
+upstream/** -text
+lock/** -text
+*.tgz binary
