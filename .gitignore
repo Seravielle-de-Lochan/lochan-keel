@@ -1,0 +1,21 @@
+# The materialized runtime is rebuilt from upstream/ by scripts\materialize.ps1.
+# It is large and reconstitutable, so it is not committed. The floor of record
+# is the vendored artifact in upstream/, anchored in PIN.md.
+/runtime/
+
+# Never let a house (agent state, memory, secrets, channel tokens) into this repo.
+/home/
+*.key
+*.age
+accounts.json
+auth-sync-token.txt
+
+# OS / tooling noise
+Thumbs.db
+desktop.ini
+.DS_Store
+npm-debug.log*
+
+# Local npm cache for offline rebuilds (reconstitutable, large)
+/.npm-cache/
+/runtime.prev-*/
